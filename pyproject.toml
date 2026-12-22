@@ -1,0 +1,4 @@
+[project]
+name="ai_rearch_governance_delay_risk_lab"
+version="0.1.0"
+requires-python=">=3.10"
